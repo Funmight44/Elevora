@@ -105,9 +105,7 @@ export default function Contact() {
               <ArrowUpRight />
             </a>
             <div>
-              <span>
-                <MapPin />
-              </span>
+              <span><MapPin /></span>
               <div>
                 <small>FIND US</small>
                 Brooklyn, New York
