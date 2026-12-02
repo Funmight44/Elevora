@@ -6,8 +6,12 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  position: relative;
-  z-index: 3;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: var(--paper); 
 }
 
 .brand {
@@ -945,9 +949,18 @@
 }
 
 @media (max-width: 650px) {
-  .header {
-    width: calc(100% - 40px);
+   html {
+    scroll-padding-top: 78px;
   }
+  
+  body {
+  padding-top: 70px;
+}
+
+  .header {
+  width: calc(100% - 40px);
+  height: 70px;
+}
 
   .wrap {
     width: calc(100% - 40px);
@@ -962,19 +975,20 @@
     padding: 8px;
   }
 
+  
   .nav {
-    display: none;
-    position: absolute;
-    top: 69px;
-    left: -20px;
-    right: -20px;
-    background: var(--paper);
-    padding: 20px;
-    box-shadow: 0 15px 20px #0f274714;
-    align-items: stretch;
-    gap: 0;
-    flex-direction: column;
-  }
+  display: none;
+  position: absolute;
+  top: 70px;
+  left: -20px;
+  right: -20px;
+  background: var(--paper);
+  padding: 20px;
+  box-shadow: 0 15px 20px #0f274714;
+  align-items: stretch;
+  gap: 0;
+  flex-direction: column;
+}
 
   .nav.open {
     display: flex;

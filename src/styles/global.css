@@ -15,13 +15,28 @@
   --serif: 'Playfair Display', Georgia, serif;
 }
 
+ html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+} 
+
 * {
   box-sizing: border-box;
 }
 
+/* body {
+  margin: 0;
+  min-width: 320px;
+  padding-top: 82px;
+} */
+
 body {
   margin: 0;
   min-width: 320px;
+  padding-top: 82px;
+  font-family: 'DM Sans', sans-serif;
+  background: var(--paper);
+  color: var(--slate);
 }
 
 button,
@@ -166,4 +181,5 @@ h2 em,
     min-height: 48px;
   }
 
+  
 }
